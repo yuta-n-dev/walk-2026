@@ -1,0 +1,17 @@
+venv/
+.env
+__pycache__/
+*.pyc
+public/map.html
+# WALK2026 generated data
+/data/
+/map.html
+*.safetensors
+*.pt
+*.pth
+*.zip
+
+# Secrets
+.env.*
+!.env.example
+/public/check_routes.html
