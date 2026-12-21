@@ -228,3 +228,7 @@ node_modules/
 .vercel/
 .env.*
 !.env.example
+next-env.d.ts
+*.tsbuildinfo
+frontend/out/
+!frontend/src/lib/
